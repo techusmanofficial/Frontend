@@ -1,0 +1,125 @@
+.courses-box-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    background-color: rgb(23, 23, 23);
+    gap: 10px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    /* padding-top: 20px; */
+    border-radius: 2px;
+    border-bottom-right-radius: 40px;
+    /* border-bottom: 1px solid rgb(5, 163, 121);
+    border-left: 1px solid rgb(5, 163, 121);
+    border-right: 1px solid rgb(5, 163, 121); */
+}
+
+
+.course-box-body-top{
+    position: relative;
+}
+.course-box-body-top img{
+    width: 400px;
+}
+.course-box-ribon {
+    width: 100%;
+    height: 4px;
+    background-color: rgb(163, 5, 5);
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+
+.course-box-body-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 3px;
+}
+
+.course-box-body-heading{
+    display: flex;
+    align-items: start;
+    gap: 6px;
+    flex-direction: column;
+}
+
+.course-box-body-bottom h2 {
+    font-size: 20px;
+}
+
+.course-box-body-bottom p {
+    font-size: 16px;
+    color: rgb(161, 161, 161);
+}
+
+.course-box-last {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.course-box-last button {
+    font-size: 15px;
+    padding: 5px 15px;
+    color: white;
+    background-color: rgb(5, 163, 121);
+    border: none;
+    cursor: pointer;
+}
+
+.course-box-last button:hover {
+    background-color: rgb(0, 124, 91);
+    transition: .5s;
+}
+
+.course-box-last p {
+    font-size: 21px;
+    color: rgb(255, 0, 0);
+}
+
+
+@media screen and (max-width:750px) {
+    .courses-box-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 10px;
+        width: 300px;
+    }
+
+    .course-box-body-top img{
+        width: 280px;
+    }
+
+    .course-box-last button {
+        font-size: 16px;
+        padding: 5px 15px;
+        color: white;
+        background-color: rgb(5, 163, 121);
+        border: none;
+        cursor: pointer;
+        width: 140px;
+    }
+
+    .courses {
+        width: 100%;
+        height: 1450px;
+    }
+
+    .courses-heading p {
+        color: rgb(161, 161, 161);
+        text-align: center;
+    }
+    
+    .courses-heading h2 {
+        font-size: 21px;
+        }
+    
+    .courses-heading hr {
+        width: 25%;
+        height: 2px;
+    }
+}

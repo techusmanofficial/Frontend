@@ -1,0 +1,213 @@
+.blogs {
+    background-color: rgb(6, 5, 5);
+    height: 1400px;
+}
+
+.blogs-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    width: 97%;
+    margin: auto;
+    margin-top: 70px;
+}
+
+.blogs-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.blogs-heading h2 {
+    font-size: max(2.6vw, 30px);
+    color: rgb(4, 216, 160);
+}
+
+.blogs-heading p {
+    color: rgb(161, 161, 161);
+}
+
+.blogs-heading hr {
+    width: 36%;
+    height: 2px;
+    background-color: rgb(0, 124, 91);
+}
+
+.blogs-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.blogs-boxes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.blogs-boxes-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(23, 23, 23);
+    padding: 10px 10px;
+    /* border: 2px solid rgb(0, 124, 91); */
+    /* border-radius: 20px; */
+    width: 74%;
+
+
+}
+
+.blog-container-image {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    overflow-y: hidden;
+}
+
+.blog-container-image img {
+    width: max(96vw, 150px);
+    cursor: pointer;
+    border-radius: 12px;
+    box-shadow: .1vw .1vw 1vw rgb(0, 0, 0);
+    transition: transform 0.5s ease;
+    /* Smooth transition for scaling effect */
+}
+
+
+.blog-container-image img:hover {
+    transform: scale(1.1);
+    /* Scales up the image to 120% of its original size */
+}
+
+
+.blogs-container-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.blogs-container-content h2 {
+    font-size: max(3vw, 20px);
+    cursor: pointer;
+}
+
+.blogs-container-content p {
+    color: rgb(161, 161, 161);
+    font-style: 1.3vw;
+}
+
+.blogs-container-dates {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    color: rgb(161, 161, 161);
+}
+
+.blogs-see-more {
+    font-size: 16px;
+    padding: 7px 19px;
+    color: white;
+    background-color: rgb(5, 163, 121);
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.blogs-see-more:hover {
+    background-color: rgb(0, 124, 91);
+    transition: .5s;
+}
+
+
+@media (max-width:984px) {
+    .blogs-boxes-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        /* border-radius: 20px; */
+        width: 89%;
+
+
+    }
+
+    .blog-container-image img {
+        width: max(76vw, 150px);
+        cursor: pointer;
+        border-radius: 12px;
+        box-shadow: .1vw .1vw 1vw rgb(0, 0, 0);
+        transition: transform 0.5s ease;
+        /* Smooth transition for scaling effect */
+    }
+}
+
+
+@media (max-width:500px) {
+    .blogs-boxes-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        width: 79%;
+
+
+    }
+
+    .blog-container-image img {
+        width: max(70vw, 150px);
+        cursor: pointer;
+        border-radius: 12px;
+        box-shadow: .1vw .1vw 1vw rgb(0, 0, 0);
+        transition: transform 0.5s ease;
+        /* Smooth transition for scaling effect */
+    }
+}
+
+@media (max-width:450px) {
+
+    .blogs {
+        background-color: rgb(6, 5, 5);
+        height: 2100px;
+    }
+    
+
+    .blogs-boxes-container {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        width: 96%;
+    }
+    .blog-container-image img {
+        width: max(82vw, 150px);
+        cursor: pointer;
+        border-radius: 12px;
+        box-shadow: .1vw .1vw 1vw rgb(0, 0, 0);
+        transition: transform 0.5s ease;
+        /* Smooth transition for scaling effect */
+    }
+
+    .blogs-container-dates {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        gap: 22px;
+        color: rgb(161, 161, 161);
+    }
+
+    .blogs-see-more{
+        width: 110px;
+        text-align: center;
+    }
+}

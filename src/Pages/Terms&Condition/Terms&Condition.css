@@ -1,0 +1,27 @@
+.terms-container {
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+    line-height: 1.6;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    /* background-color: black; */
+    animation: fadein 1s;
+
+  }
+  
+  .terms-heading{
+    color: rgb(5, 163, 121);
+  }
+  
+  .terms-container  h2 {
+    color: #ffffff;
+  }
+  
+  .terms-container p {
+    color: #b9b9b9;
+    font-size: 20px;
+  }
+  

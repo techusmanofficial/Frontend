@@ -1,0 +1,134 @@
+.contact-us {
+  display: flex;
+  flex-wrap: wrap;
+  /* Enables responsiveness */
+  gap: 20px;
+  padding: 20px;
+  background-color: rgb(6, 5, 5);
+  margin-top: 60px;
+  margin-bottom: 60px;
+  animation: fadein 1s;
+
+}
+
+.contact-form,
+.contact-details {
+  flex: 1;
+  min-width: 300px;
+  /* Ensures proper width on smaller screens */
+  padding: 20px;
+  background-color: rgb(23, 23, 23);
+  border: 1px solid #050505;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+  z-index: 1;
+}
+
+.video{
+  position: absolute;
+  background-position: center;
+  background-size: cover;
+  z-index: 0;
+  width:65vw;
+  overflow: hidden;
+  opacity: .7;
+  animation: fadein 1s;
+}
+
+.contact-form h2,
+.contact-details h2 {
+  margin-bottom: 20px;
+  color: rgb(4, 216, 160);
+  font-size: 24px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background-color: rgb(5, 163, 121);
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #00b353;
+  transition: all .5s;
+}
+
+
+.contact-details {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-details p {
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons i {
+  font-size: 30px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.social-icons i:hover {
+  color: #007bff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-us {
+    flex-direction: column;
+    /* Stacks items vertically */
+  }
+
+  .contact-form,
+  .contact-details {
+    margin-bottom: 20px;
+    /* Adds spacing between sections */
+  }
+}
+
+@media (max-width: 480px) {
+
+  .contact-form h2,
+  .contact-details h2 {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+    /* Full-width button for smaller screens */
+  }
+}

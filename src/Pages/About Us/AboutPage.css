@@ -1,0 +1,136 @@
+.about-page{
+    width: 90%;
+    margin: auto;
+    margin-top: 60px;
+    animation: fadein 1s;
+}
+
+.about-page-content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px 2px;
+}
+.about-page-content hr{
+    width: 30%;
+    height: 1px;
+    margin-bottom: 10px;
+}
+
+.about-page-top{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 2px;
+}
+
+.about-page-content-right{
+    display: flex;
+    align-items: center;
+}
+
+.about-page-img{
+    width: max(32vw,200px);
+}
+
+.about-page-content-left{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+}
+
+.about-page-heading{
+    font-size: 20px;
+    color: rgb(5, 163, 121);
+}
+
+.about-page-content-right h2{
+    font-size: max(3.4vw,20px);
+}
+
+.about-page-content-right p{
+    font-size: 1.1vw;
+}
+
+.about-page-bottom{
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.youtube{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.facebook{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.instagram{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.about-page-bottom p{
+    font-size: 15px;
+    color: rgb(215, 215, 215);
+}
+
+.about-page-bottom h2{
+    font-size: 38px;
+    color: rgb(5, 163, 121);
+}
+
+
+@media screen and (max-width: 750px) {
+    .about-page-content{
+        flex-direction: column;
+    }
+
+    .about-page-img{
+        width: 270px;
+    }
+
+    .about-page{
+        height: 600px;
+    }
+
+    .about-page-content-right{
+        width: 100%;
+        align-items: center;
+    }
+
+    .about-page-content-right{
+        align-items: center;
+        width: 90%;
+    }
+
+    .about-page-heading{
+        font-size: 20px;
+        color: rgb(5, 163, 121);
+        text-align: center;
+    }
+    
+    .about-page-content-left h2{
+        font-size: 20px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .about-page-content-left p{
+        font-size: 10px;
+        width: 100%;
+    }
+
+}

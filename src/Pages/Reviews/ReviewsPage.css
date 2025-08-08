@@ -1,0 +1,55 @@
+.reviews-page{
+    width: 100%;
+    background-color: rgb(6, 5, 5);
+    margin-top: 50px;
+    animation: fadein 1s;
+
+
+}
+.reviews-page-content {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.reviews-page h2 {
+    font-size: max(2.6vw, 30px);
+    color: rgb(4, 216, 160);
+}
+
+.reviews-page hr {
+    width: 20%;
+    height: 2px;
+    background-color: rgb(5, 163, 121);
+}
+
+.review-page-text {
+    max-width: 60%;
+    color: rgb(161, 161, 161);
+    text-align: center;
+}
+
+.review-page-main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+/* display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px,1fr));
+gap: 30px;
+row-gap: 50px; */
+
+
+@media (max-width:750px) {
+    .review-page-main {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
